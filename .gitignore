@@ -89,5 +89,6 @@ secret.py
 db.sqlite3
 
 
-config.bat
 node_modules
+
+.env
